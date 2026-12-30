@@ -1,0 +1,11 @@
+{
+  "name": "BondPriceKit",
+  "slug": "bondpricekit",
+  "topic": "债券定价工具：固定票息债券价格、YTM、久期、凸性、应计利息与现金流表",
+  "stage": "待发布",
+  "progress": 100,
+  "tests_passed": 43,
+  "tests_total": 43,
+  "updated_at": "2026-12-30T14:39:11+08:00",
+  "note": "去重结论：本地全部 status.json name 及 PromptProof/BrailleForge/LogVeil/SpanCalc/PyDeadwood/FlakePeek/ISBNKit 无债券定价功能重复；web 搜索 GitHub 精确名 bondpricekit 无同名仓库命中，保留原名。43 个 unittest 全过并在全新复制目录复跑通过。未发布、未推送、无远程。"
+}
